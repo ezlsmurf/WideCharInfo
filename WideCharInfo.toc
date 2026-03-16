@@ -1,0 +1,7 @@
+## Interface: 120001
+## Title: WideCharInfo
+## Notes: Widens the character and inspect panel model areas.
+## Author: Ezlx
+## Version: 1.0.0
+
+WideCharInfo.lua
